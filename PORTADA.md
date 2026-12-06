@@ -1,7 +1,6 @@
 # 🏫 Práctica: Servidores Web para un Centro Educativo
 
 > **Despliegue y administración de Apache2 y Nginx en Ubuntu Server (Proxmox VE)**  
-> **Entrega:** 11 de diciembre · **Estado:** Completado y listo para exposición
 
 ---
 
