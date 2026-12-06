@@ -31,5 +31,5 @@
 
 ```text
 .
-├── TRABAJO.md          # Documentación técnica paso a paso de la práctica
-└── PORTADA.md         # Portada y resumen ejecutivo del repositorio
+├── README.md          # Portada y resumen ejecutivo del repositorio
+└── TRABAJO.md         # Documentación técnica paso a paso de la práctica
