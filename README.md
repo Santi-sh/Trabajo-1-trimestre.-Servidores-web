@@ -1,10 +1,10 @@
-# 🏫 Práctica: Servidores Web para un Centro Educativo
+# Práctica: Servidores Web para un Centro Educativo
 
 > **Despliegue y administración de Apache2 y Nginx en Ubuntu Server (Proxmox VE)**  
 
 ---
 
-## 📌 Datos del Proyecto
+## Datos del Proyecto
 
 | Campo | Detalle |
 | :--- | :--- |
@@ -17,7 +17,7 @@
 
 ---
 
-## 🎯 Resumen de lo Implementado
+## Resumen de lo Implementado
 
 * **Resolución de nombres local (`/etc/hosts`):** Mapeo de los dominios internos del instituto hacia la máquina virtual.
 * **Pila LAMP y WordPress (`centro.intranet`):** Instalación de Apache2, PHP, MySQL (`wordpress_db`) y despliegue de WordPress.
@@ -26,10 +26,3 @@
 * **Segundo servidor en Nginx (`servidor2.centro.intranet:8080`):** Configuración en el puerto `8080`, ejecución de PHP mediante `PHP-FPM` y acceso a `phpMyAdmin`.
 
 ---
-
-## 📂 Estructura del Repositorio
-
-```text
-.
-├── README.md          # Portada y resumen ejecutivo del repositorio
-└── TRABAJO.md         # Documentación técnica paso a paso de la práctica
