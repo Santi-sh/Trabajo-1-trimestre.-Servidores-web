@@ -6,7 +6,7 @@
 
 ## Acceso a la Práctica Completa
 
-🖥 **[Abrir `TRABAJO.md` — Desarrollo paso a paso, comandos y captura](./TRABAJO.md)**
+🖥 **[Abrir — Desarrollo paso a paso](./TRABAJO.md)**
 
 ---
 ## Datos del Proyecto
