@@ -1,9 +1,5 @@
 # Práctica: Implantación y Administración de Servidores Web (Apache2 y Nginx)
 
-**Asignatura:** Servicios en Red e Internet / Implantación de Aplicaciones Web  
-**Entorno de despliegue:** Máquina Virtual Ubuntu en Proxmox VE  
-**Fecha límite de entrega:** 11 de diciembre  
-
 ---
 
 ## 📋 Índice de Contenidos
