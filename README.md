@@ -13,7 +13,6 @@
 | **Entorno de virtualización** | Proxmox VE — Máquina Virtual Ubuntu |
 | **Servidores web** | Apache2 (puerto `80`) y Nginx (puerto `8080`) |
 | **Dominios configurados** | `centro.intranet` · `departamentos.centro.intranet` · `servidor2.centro.intranet` |
-| **Fecha de entrega** | 11 de diciembre |
 
 ---
 
