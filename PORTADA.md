@@ -8,8 +8,8 @@
 
 | Campo | Detalle |
 | :--- | :--- |
-| **Módulo / Asignatura** | Servicios en Red e Internet / Implantación de Aplicaciones Web |
-| **Curso** | 1.er Trimestre |
+| **Módulo / Asignatura** | Servicios en Red e Internet |
+| **Curso** | 2º ASIR |
 | **Entorno de virtualización** | Proxmox VE — Máquina Virtual Ubuntu |
 | **Servidores web** | Apache2 (puerto `80`) y Nginx (puerto `8080`) |
 | **Dominios configurados** | `centro.intranet` · `departamentos.centro.intranet` · `servidor2.centro.intranet` |
