@@ -4,6 +4,11 @@
 
 ---
 
+## Acceso a la Práctica Completa
+
+👉 **[Abrir `TRABAJO.md` — Desarrollo paso a paso, comandos y captura](./TRABAJO.md)**
+
+---
 ## Datos del Proyecto
 
 | Campo | Detalle |
