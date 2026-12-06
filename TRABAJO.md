@@ -9,7 +9,6 @@
 4. [Despliegue de aplicación Python (WSGI) y autenticación en `departamentos.centro.intranet`](#4-despliegue-de-aplicación-python-wsgi-y-autenticación-en-departamentoscentrointranet)
 5. [Monitorización de logs con AWStats](#5-monitorización-de-logs-con-awstats)
 6. [Instalación de Nginx (puerto 8080), PHP-FPM y phpMyAdmin en `servidor2.centro.intranet`](#6-instalación-de-nginx-puerto-8080-php-fpm-y-phpmyadmin-en-servidor2centrointranet)
-7. [Puntos clave para la exposición](#7-puntos-clave-para-la-exposición)
 
 ---
 
@@ -380,9 +379,3 @@ Accedemos desde el navegador a:
 > 📸 **[INSERTAR CAPTURA 7: Salida de `ss -tulpn` mostrando los puertos 80 y 8080 activos, junto con `phpinfo()` y el login de `phpMyAdmin` en `http://servidor2.centro.intranet:8080/phpmyadmin`]**
 
 ---
-
-## 7. Puntos clave para la exposición
-
-* **Organización de imágenes en el repositorio:** Las capturas se almacenan en una carpeta `/img` dentro del repositorio y se enlazan mediante sintaxis Markdown (`![Descripción](./img/captura1.png)`).
-* **Coexistencia de servidores:** Apache2 y Nginx pueden operar en la misma máquina virtual siempre que escuchen en puertos distintos (`80` y `8080`).
-* **Diferencia en la ejecución de PHP:** Apache utiliza un módulo integrado (`libapache2-mod-php`) dentro de sus propios procesos, mientras que Nginx delega la ejecución de scripts `.php` a un demonio externo (`PHP-FPM`) a través del protocolo FastCGI.
