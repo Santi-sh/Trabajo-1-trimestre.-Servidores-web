@@ -395,6 +395,7 @@ server {
     }
 }
 ```
+<img width="841" height="360" alt="imagen" src="https://github.com/user-attachments/assets/ad8b4d7a-1766-4a32-bedf-3c5ff0469151" />
 
 Activamos la configuración en Nginx, comprobamos la sintaxis y reiniciamos el servicio:
 ```bash
@@ -408,11 +409,15 @@ Comprobamos que Apache escucha en el puerto `80` y Nginx en el puerto `8080` sim
 ```bash
 sudo ss -tulpn | grep -E ':80|:8080'
 ```
+<img width="1240" height="90" alt="imagen" src="https://github.com/user-attachments/assets/09c0059b-19ae-4a02-82cf-f73ed0e43131" />
 
 Accedemos desde el navegador a:
 * `http://servidor2.centro.intranet:8080/info.php` (Comprobación de PHP en Nginx)
 * `http://servidor2.centro.intranet:8080/phpmyadmin` (Acceso a phpMyAdmin)
 
-> 📸 **[INSERTAR CAPTURA 7: Salida de `ss -tulpn` mostrando los puertos 80 y 8080 activos, junto con `phpinfo()` y el login de `phpMyAdmin` en `http://servidor2.centro.intranet:8080/phpmyadmin`]**
+<img width="1312" height="779" alt="imagen" src="https://github.com/user-attachments/assets/99478d4f-22c0-4198-8ce6-ce85e85b0205" />
+
+<img width="1248" height="786" alt="imagen" src="https://github.com/user-attachments/assets/bdbe2041-6727-4e78-98c0-7c97272b9831" />
+
 
 ---
