@@ -43,7 +43,10 @@ ping -c 2 departamentos.centro.intranet
 ping -c 2 servidor2.centro.intranet
 ```
 
-> 📸 **[INSERTAR CAPTURA 1: Contenido del archivo `/etc/hosts` y respuesta del comando `ping` a los tres dominios]**
+<img width="611" height="279" alt="imagen" src="https://github.com/user-attachments/assets/4291012c-2780-4f11-9025-24f503ab05c0" />
+
+<img width="634" height="353" alt="imagen" src="https://github.com/user-attachments/assets/b6599e75-b651-42c7-b082-391e9d79f36e" />
+
 
 ---
 
@@ -66,7 +69,9 @@ sudo systemctl status apache2
 apache2ctl -M | grep php
 ```
 
-> 📸 **[INSERTAR CAPTURA 2: Salida de `systemctl status apache2` mostrando el servicio activo (`active (running)`) y los módulos cargados con `apache2ctl -M | grep php`]**
+<img width="1044" height="408" alt="imagen" src="https://github.com/user-attachments/assets/28cc1a8b-5c44-4bb1-b2ec-f3b18bad7ab4" />
+
+<img width="1041" height="68" alt="imagen" src="https://github.com/user-attachments/assets/3a62e3ca-9e76-42ac-89a7-f42e2f9c8ca6" />
 
 ### 2.3. Configuración de la Base de Datos para WordPress
 Accedemos a la consola de MySQL para crear la base de datos y un usuario dedicado con todos los privilegios sobre ella:
@@ -83,6 +88,9 @@ GRANT ALL PRIVILEGES ON wordpress_db.* TO 'wp_admin'@'localhost';
 FLUSH PRIVILEGES;
 EXIT;
 ```
+
+<img width="831" height="588" alt="imagen" src="https://github.com/user-attachments/assets/8dc758a4-d7c0-4319-af43-a779599db505" />
+
 
 > 📸 **[INSERTAR CAPTURA 3: Creación de la base de datos `wordpress_db` y el usuario `wp_admin` en MySQL]**
 
