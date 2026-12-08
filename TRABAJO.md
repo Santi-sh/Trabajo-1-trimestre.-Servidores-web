@@ -89,7 +89,7 @@ FLUSH PRIVILEGES;
 EXIT;
 ```
 
-<img width="631" height="488" alt="imagen" src="https://github.com/user-attachments/assets/8dc758a4-d7c0-4319-af43-a779599db505" />
+<img width="631" height="438" alt="imagen" src="https://github.com/user-attachments/assets/8dc758a4-d7c0-4319-af43-a779599db505" />
 
 ---
 
@@ -143,7 +143,12 @@ sudo systemctl reload apache2
 ### 3.3. Instalación vía web
 Abrimos el navegador en `http://centro.intranet`, introducimos los datos de la base de datos (`wordpress_db`, `wp_admin`, `Admin1234!`) y finalizamos el asistente de instalación de WordPress.
 
-<img width="1051" height="694" alt="imagen" src="https://github.com/user-attachments/assets/da2dbed2-6e62-4378-8cd9-09af509dffcf" />
+<img width="990" height="594" alt="imagen" src="https://github.com/user-attachments/assets/da2dbed2-6e62-4378-8cd9-09af509dffcf" />
+
+<img width="420" height="381" alt="imagen" src="https://github.com/user-attachments/assets/75f380e6-9176-4afe-93bc-dfbd1fd5f4f5" />
+
+<img width="465" height="161" alt="imagen" src="https://github.com/user-attachments/assets/12af8172-5e62-499e-bbb6-fe507fd4241e" />
+
 
 ---
 
@@ -191,6 +196,7 @@ def application(environ, start_response):
     start_response(status, response_headers)
     return [output]
 ```
+<img width="782" height="392" alt="imagen" src="https://github.com/user-attachments/assets/24b1e505-94a9-4115-b10d-2d2f803fe6f0" />
 
 Asignamos permisos adecuados:
 ```bash
@@ -205,7 +211,10 @@ Generamos un archivo de contraseñas fuera del directorio público web (`/etc/ap
 sudo apt install apache2-utils -y
 sudo htpasswd -c /etc/apache2/.htpasswd profesor
 ```
-*(Introducimos la contraseña deseada cuando el sistema la solicite).*
+*(Introducimos la contraseña deseada cuando el sistema la solicite, en nuestro caso "usuario").*
+
+<img width="826" height="719" alt="imagen" src="https://github.com/user-attachments/assets/0cedfbea-1ea8-47fc-9cf8-239224d5db38" />
+
 
 ### 4.4. Creación del VirtualHost para `departamentos.centro.intranet`
 Creamos el archivo de configuración vinculando el script WSGI y exigiendo autenticación:
@@ -241,7 +250,9 @@ sudo apache2ctl configtest
 sudo systemctl reload apache2
 ```
 
-> 📸 **[INSERTAR CAPTURA 5: Ventana emergente de autenticación al entrar en `http://departamentos.centro.intranet` y vista de la aplicación Python tras iniciar sesión]**
+<img width="693" height="452" alt="imagen" src="https://github.com/user-attachments/assets/9d7668d6-7d74-4695-b346-b3cc718e0a01" />
+
+<img width="833" height="263" alt="imagen" src="https://github.com/user-attachments/assets/2d24730e-53dd-418e-8994-6e733ab6e085" />
 
 ---
 
@@ -271,6 +282,16 @@ LogFormat=1
 SiteDomain="centro.intranet"
 HostAliases="localhost 127.0.0.1 centro.intranet"
 ```
+*(Se recomienda buscar cada linea con Ctrl + F y escribir cada nombre para cambiar el valor).*
+
+<img width="382" height="136" alt="imagen" src="https://github.com/user-attachments/assets/46550bdd-8207-45e4-80bc-2ae872504773" />
+
+<img width="236" height="122" alt="imagen" src="https://github.com/user-attachments/assets/1f9c502e-4f25-4531-a460-79ecff10cd81" />
+
+<img width="236" height="123" alt="imagen" src="https://github.com/user-attachments/assets/6bc4b259-e208-482c-943a-9fb52d22c480" />
+
+<img width="385" height="119" alt="imagen" src="https://github.com/user-attachments/assets/9071ac9c-5db8-4211-8e7f-28aae6fe6d5c" />
+
 
 ### 5.3. Publicación de AWStats en Apache
 Añadimos la configuración de alias dentro del VirtualHost de `centro.intranet` para poder consultar las estadísticas desde `http://centro.intranet/awstats/awstats.pl?config=centro.intranet`:
@@ -298,7 +319,11 @@ sudo systemctl reload apache2
 sudo /usr/lib/cgi-bin/awstats.pl -config=centro.intranet -update
 ```
 
-> 📸 **[INSERTAR CAPTURA 6: Ejecución del comando de actualización de AWStats y panel web de estadísticas en `http://centro.intranet/awstats/awstats.pl?config=centro.intranet`]**
+<img width="855" height="232" alt="imagen" src="https://github.com/user-attachments/assets/846556d2-f72e-46b1-b441-523d84e6c610" />
+
+
+<img width="1251" height="789" alt="imagen" src="https://github.com/user-attachments/assets/29f1af0f-73d8-4599-aa89-2f3ff2c350a0" />
+
 
 ---
 
@@ -315,11 +340,18 @@ Verificamos el socket de PHP-FPM instalado (por ejemplo `/run/php/php8.3-fpm.soc
 ```bash
 ls /run/php/
 ```
+<img width="447" height="37" alt="imagen" src="https://github.com/user-attachments/assets/37963e49-219e-42c3-a07a-686304b5bc56" />
 
 ### 6.2. Instalación de phpMyAdmin
 Instalamos `phpmyadmin` desde los repositorios. Durante la instalación:
 * Cuando pregunte por el servidor web a configurar automáticamente, **no seleccionamos ninguno** (pulsamos `Tab` y `Enter`), ya que lo enlazaremos manualmente en Nginx.
-* Seleccionamos **Sí** para configurar la base de datos con `dbconfig-common` y establecemos una contraseña para el usuario de control de phpMyAdmin.
+
+<img width="532" height="277" alt="imagen" src="https://github.com/user-attachments/assets/e0ffe8d1-2466-4792-9917-5fcfaecb3d9a" />
+
+* Seleccionamos **Sí** para configurar la base de datos con `dbconfig-common` y establecemos una contraseña (Admin1234!) para el usuario de control de phpMyAdmin.
+
+<img width="599" height="380" alt="imagen" src="https://github.com/user-attachments/assets/1cb36b6a-dd00-46a7-8a3f-eb0e002fb4e4" />
+
 
 ```bash
 sudo apt install phpmyadmin -y
