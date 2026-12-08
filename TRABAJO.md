@@ -89,10 +89,7 @@ FLUSH PRIVILEGES;
 EXIT;
 ```
 
-<img width="831" height="588" alt="imagen" src="https://github.com/user-attachments/assets/8dc758a4-d7c0-4319-af43-a779599db505" />
-
-
-> 📸 **[INSERTAR CAPTURA 3: Creación de la base de datos `wordpress_db` y el usuario `wp_admin` en MySQL]**
+<img width="631" height="488" alt="imagen" src="https://github.com/user-attachments/assets/8dc758a4-d7c0-4319-af43-a779599db505" />
 
 ---
 
@@ -103,7 +100,7 @@ Descargamos la última versión oficial de WordPress, la descomprimimos en `/var
 
 ```bash
 cd /tmp
-wget [https://wordpress.org/latest.tar.gz](https://wordpress.org/latest.tar.gz)
+wget https://wordpress.org/latest.tar.gz
 tar -xzvf latest.tar.gz
 sudo mv wordpress /var/www/centro
 sudo chown -R www-data:www-data /var/www/centro
@@ -146,7 +143,7 @@ sudo systemctl reload apache2
 ### 3.3. Instalación vía web
 Abrimos el navegador en `http://centro.intranet`, introducimos los datos de la base de datos (`wordpress_db`, `wp_admin`, `Admin1234!`) y finalizamos el asistente de instalación de WordPress.
 
-> 📸 **[INSERTAR CAPTURA 4: Asistente de instalación de WordPress y portada de `http://centro.intranet` funcionando]**
+<img width="1051" height="694" alt="imagen" src="https://github.com/user-attachments/assets/da2dbed2-6e62-4378-8cd9-09af509dffcf" />
 
 ---
 
