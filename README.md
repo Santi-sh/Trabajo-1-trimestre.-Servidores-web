@@ -13,6 +13,7 @@
 
 | Campo | Detalle |
 | :--- | :--- |
+| **Alumno** | Santiago Ramírez Hermoso |
 | **Módulo / Asignatura** | Servicios en Red e Internet |
 | **Curso** | 2º ASIR |
 | **Entorno de virtualización (Proxmox)** | VM 158 (Ubuntu-SRH-SRI) |
