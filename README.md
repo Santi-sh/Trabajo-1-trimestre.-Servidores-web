@@ -15,7 +15,7 @@
 | :--- | :--- |
 | **Módulo / Asignatura** | Servicios en Red e Internet |
 | **Curso** | 2º ASIR |
-| **Entorno de virtualización** | Proxmox VE — Máquina Virtual Ubuntu |
+| **Entorno de virtualización** | VM 158 (Ubuntu-SRH-SRI) |
 | **Servidores web** | Apache2 (puerto `80`) y Nginx (puerto `8080`) |
 | **Dominios configurados** | `centro.intranet` · `departamentos.centro.intranet` · `servidor2.centro.intranet` |
 
